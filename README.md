@@ -15,6 +15,7 @@ The IAB Technology Laboratory is a nonprofit research and development consortium
 
 The IAB Tech Lab spearheads the development of technical standards, creates and maintains a code library to assist in rapid, cost-effective implementation of IAB standards, and establishes a test platform for companies to evaluate the compatibility of their technology solutions with IAB standards, which for 18 years have been the foundation for interoperability and profitable growth in the digital advertising supply chain. Further details about the IAB Technology Lab can be found at [https://www.iabtechlab.com/](https://www.iabtechlab.com/)
 
+
 ### License
 
 Ads.txt by Programmatic Supply Chain Working Group is licensed under a Creative Commons Attribution 3.0 License. To view a copy of this license, visit creativecommons.org/licenses/by/3.0/ or write to Creative Commons, 171 Second Street, Suite 300, San Francisco, CA 94105, USA. 
